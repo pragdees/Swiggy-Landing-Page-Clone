@@ -1,0 +1,536 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* width: 1200px; */
+}
+#section1{
+    background-color: rgb(255, 82, 0);
+    height: 820px;
+    width: 1521px;
+    
+}
+
+
+/* Navbar */
+#parent>#section1>#navbar>ul>a>li{
+color: white;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+font-weight: bold;
+list-style: none;
+word-spacing: 5px;
+}
+a{
+    text-decoration: none;
+}
+
+#parent>#section1>#navbar>ul{
+    display: flex;
+    position: absolute;
+    justify-content: space-evenly;
+    align-items: center;
+    top: 7px;
+    left: 700px;
+    height: 100px;
+    width: 700px; 
+    list-style: none;
+    
+}
+#logo{
+    height: 50px;
+    width: 160px;
+    position: absolute;
+    top: 35px;
+    left: 150px;
+}
+#get{
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid white;
+    background-color:  rgb(255, 82, 0);
+    color: white;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+#Sign{
+    padding: 15px;
+    padding-left: 40px;
+    padding-right: 40px;
+    border-radius:14px;
+    border: none;
+    cursor: pointer;
+    background-color:  rgb(0, 0, 0);
+    color: white;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 800;
+    font-size: 16px;
+}
+#head{
+    color: white;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: absolute;
+    top: 180px;
+    left: 450px;
+    height: 60px;
+    width: 700px;
+    font-size: 45px;
+    text-align: center;
+}
+#search1{
+    padding-top:20px ;
+    padding-bottom: 20px;
+    padding-left: 40px;
+    padding-right: 15px;
+    border-radius: 10px;
+    border: 1px solid white;
+    position: absolute;
+    left: 400px;
+    top: 320px;
+    font-size: 15px;
+    font-weight:bold;
+    width: 290px;
+    z-index: 0;
+}
+#iconloc{
+    
+    font-size: large;
+    position: absolute;
+    top: 340px;
+    left: 410px;
+    color: rgb(220, 82, 9);
+    z-index: 1;
+}
+#search2{
+    padding-top:18px;
+    padding-bottom: 18px;
+    padding-left: 20px;
+    padding-right: 15px;
+    border-radius: 10px;
+    border: 1px solid white;
+    position: absolute;
+    left: 710px;
+    top: 320px;
+    font-size: 18px;
+    font-weight:bold;
+    width: 450px;
+    
+}
+#iconsearch{
+    font-size: large;
+    position: absolute;
+    top: 340px;
+    left: 1110px;
+    color: rgb(220, 82, 9);
+    z-index: 1; 
+}
+#card{
+    display: flex;
+    position: absolute;
+    top: 410px;
+    left: 180px;
+    animation-name: zoomin;
+    animation-duration: 3s;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+}
+.cards{
+    height: 380px;
+    width: 400px;
+    
+}
+@keyframes zoomin{
+    from{
+        top: 460px;
+    }
+    to{
+
+    }
+}
+.cards:hover{
+    padding: 15px;
+    cursor: pointer;  
+}
+
+#left{
+    height: 500px;
+    width: 250px;
+    position: absolute;
+    top: 100px;
+    
+    animation-name: slideleft;
+    animation-duration: 3s;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+}
+@keyframes slideleft{
+    from{
+        left: -50px;
+    }
+    to{
+        left: 0px;
+    }
+}
+
+
+#right{
+    height: 490px;
+    width: 250px;
+    position: absolute;
+    top: 100px;
+    left: 1271px;
+    animation-name: slideright;
+    animation-duration: 3s;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+}
+@keyframes slideright{
+    from{
+        left: 1320px;
+    }
+    to{
+    
+    }
+}
+
+/* Section2 */
+
+#section2>h2{
+    position: absolute;
+    top: 940px;
+    left: 100px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+#section2>#grid{
+    position: absolute;
+    top: 1000px;
+    left: 100px;
+    display: grid;
+    grid-template-columns:100px 100px 100px 100px 100px 100px 100px;
+    grid-column-gap: 100px;
+    grid-row-gap: 30px;
+    
+}
+#foodbut,#foodimg{
+    height: 150px;
+    width: 150px;
+    background-color: white;
+    border: 1px;
+    border-radius: 10px;;
+    cursor: pointer;
+}
+
+
+#section2 button:hover{
+    padding-top: 5px;
+    
+}
+#section3>h2{
+    position: absolute;
+    top: 1430px;
+    left: 100px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#grocgrid{
+    position: absolute;
+    top: 1510px;
+    left: 100px;
+    display: flex;
+    grid-column-gap: 45px;
+    
+}
+#grocbut,#grocimg{
+    background-color: white;
+    border: none;
+    height: 170px;
+    width: 150px;
+    cursor: pointer;
+
+}
+#section3 button:hover{
+    padding-top: 5px;
+}
+
+
+
+#section4>h2{
+    position: absolute;
+    top: 1800px;
+    left: 100px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#dineoutcard{
+    display: flex; 
+    position: absolute;
+    top: 1880px;
+    left: 100px;
+    height: 800px;
+    gap: 15px;
+    
+
+}
+#dineoutcard1{
+    height: 385px;
+    width: 321px;
+    border: 2px solid;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 8px;
+    border: 2px solid white;
+    box-shadow: 0px 0px 1px 0px;
+}
+#dineoutcard1>#restaurantname{
+    position: relative;
+    z-index: 1;
+
+    top: 165px;
+    left: 10px;
+    color: white;
+    font-size: 19px;
+    font-weight: 900;
+}
+#dineoutcard1>#rating{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+    position: relative;
+    z-index: 1;
+    width: 18px;
+    top: 140px;
+    left: 270px;
+    color: white;
+    font-size: 18px;
+}
+
+#dineoutcard1>img{
+    margin-left: 0px;
+    height: 200px;
+    width: 322px;
+    margin-left: -2px;
+    margin-top: -51px;
+    position:relative;
+    z-index: 0;
+    background-image:linear-gradient(to top red,green,black);
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    filter: drop-shadow(20);
+}
+#dineoutcard1>h5{
+    padding-top: 6px;
+    padding-left: 10px;
+    font-weight: 500;
+    font-size: 13px;
+    color: rgb(99, 101, 104);
+}
+
+#dineoutcard1>#flat{
+    background-color: rgb(27, 166, 114);
+   color: white;
+   position: relative;
+   top: 11px;
+   left: 10px;
+   border-radius: 7px;
+   font-size: 15px;
+   font-weight: 700;
+   justify-content: center;
+   align-items: center;
+    height: 34px;
+    width: 300px;
+    padding-top: 6px;
+    padding-bottom: 7px;
+    padding-left: 14px;
+}
+#dineoutcard1>#flat>img{
+    height: 25px;
+    width: 25px;
+    position: absolute;
+    top: 4px;
+    left: 4px;
+}
+#dineoutcard1>#off{
+    background-color: rgb(200, 249, 229);
+   color:rgb(36, 136, 36);
+   position: relative;
+   top: 20px;
+   left: 10px;
+   border-radius: 7px;
+   font-size: 15px;
+   font-weight: 500;
+   justify-content: center;
+    height: 34px;
+    width: 300px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 7px;
+}
+#dineoutcard1>h4{
+    color: rgb(0, 0, 149);
+    position: relative;
+    top: 30px;
+    left: 12px;
+    font-size: 13px;
+    font-weight: 500;
+}
+#section4 a:hover{
+    padding-top: 5px;
+
+}
+
+#cities{
+    position: absolute;
+    top: 2340px;
+    left: 100px;
+    height: 400px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;  
+    
+    
+    
+}
+#cities button{
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+    height: 50px;
+    width: 300px;
+    border-radius: 8px;
+    background-color: white ;
+    border: 0px solid;
+    box-shadow: 0px 0px 1px 0px;
+    font-weight: 600;
+    color: rgb(65, 64, 64);
+}
+#cities>#buttongrid{
+    position: relative;
+    top: 50px;
+    display: grid;
+    grid-template-columns: 300px 300px 300px 300px ;
+    grid-column-gap: 40px;
+    grid-row-gap: 20px;
+}
+#cities button:hover{
+    color: rgb(236, 45, 7);
+}
+ 
+#banner{
+    position: absolute;
+    top: 2670px;
+    left: 100px;
+}
+#banner>img{
+    height: 250px;
+    width: 1330px;
+}
+#footer {
+    height: 560px;
+    width: 1521px;
+    background-color: rgb(240, 240, 245);
+    display: flex;
+    gap: 30px;
+    position: absolute;
+    top: 3000px;
+    padding-left: 250px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#footer>#col11>a>h6{
+    font-size: 15px;
+    font-weight:500;
+    color: rgb(99, 101, 104);
+    
+}
+#col11{
+    padding-top: 50px;
+    padding-right: 90px;
+}
+#col12{
+    padding-top: 45px;
+    width: 130px;
+}
+#col13{
+    width: 150px;
+}
+#col13>div{
+    padding-top: 45px;
+}
+#col14{
+    padding-top: 45px;
+    width: 150px;
+}
+#col15{
+    width: 150px;
+}
+#col15>div{
+   padding-top: 45px; 
+}
+
+#footer>div>h4{
+    font-size:19px; 
+    font-weight: 600;
+    color: rgb(22, 9, 9); 
+    
+}
+#footer>div>div>h4{
+    font-size: 19px;
+    font-weight: 600;
+    color: rgb(22, 9, 9);
+    
+}
+#footer h5{
+    font-size: 15px;
+    font-weight:500;
+    color: rgb(99, 101, 104);
+    padding-top: 20px;
+    
+}
+#footer h5:hover{
+    color: orangered;
+}
+/* #footer>div>div>h5{
+    font-size: 15px;
+    font-weight:500;
+    color: rgb(99, 101, 104);
+    padding-top: 20px;
+} */
+#line{
+    height: 1px;
+    width: 1300px;
+    background-color:  rgb(99, 101, 104);
+    position: absolute;
+    top: 3480px;
+    left: 100px;
+}
+#footerbar{
+    position: absolute;
+    top: 3500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    gap: 20px;
+    left: 280px;
+    align-items: center;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#footerbar h3{
+    width: 600px;
+}
+
+#footerbar>div>img{
+    height: 50px;
+    padding-left: 20px;
+}
+#footerbar>#social{
+    color: red;   
+}
+#footer>h4+h5+h6{
+    color: red;
+    background-color: black;
+}
+
+/* * {
+    outline: 1px solid red;
+} */
